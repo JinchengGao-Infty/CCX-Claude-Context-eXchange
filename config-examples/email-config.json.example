@@ -1,0 +1,10 @@
+{
+  "email": "your@163.com",
+  "auth_code": "YOUR_163_AUTH_CODE_HERE",
+  "notify_to": "receiver@example.com",
+  "smtp": {
+    "host": "smtp.163.com",
+    "port": 465,
+    "secure": true
+  }
+}
